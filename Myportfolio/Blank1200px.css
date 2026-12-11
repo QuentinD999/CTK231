@@ -7,7 +7,7 @@ body {
   width: 1200px;
   border: 1px solid black;
   padding: 24px;
-  background-color: white; 
+  background-color: black; 
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   grid-column-gap: 24px;
@@ -20,7 +20,7 @@ font-size: 25px;
 font-style: normal;
   grid-column: span 12;
   text-align: center;
-  border-bottom: 3px solid white;
+  border-bottom: 3px solid black;
   background-color: black;
   color: white; 
   border-radius: 12px; 
@@ -50,7 +50,7 @@ nav li{
 }
 
 nav li a{
-  font-size: 25px; 
+  font-size: 30px; 
   text-decoration:none;
   color: white;
   transition: 1s;  
@@ -84,7 +84,7 @@ h2{
   font-size: 45px;
   margin-top: 20px;
   margin-bottom: 20px;
-  text-decoration: underline;
+  text-decoration: none;
  background-color: black;
  color: white;
 border-radius: 12px;
@@ -122,6 +122,9 @@ h3{
   grid-column: span 12;
   text-align: center;
   font-size: 20px;
+  color : white;
+  font-family: "at-kyrios-standard", sans-serif;
+
 }
 
 main{
@@ -147,7 +150,6 @@ footer{
  background-color: black;
  margin-top: 20px;
   border-radius: 12px; 
-  box-shadow: 10px 10px 10px #999; /* x, y, blur, color */
   text-shadow: 2px 2px 2px red  ; /* x, y, blur, color */
   border: 3px solid red; 
 font-family: "at-kyrios-display", sans-serif;
@@ -161,6 +163,8 @@ letter-spacing: 3px;
 footer a{
   color:white;
   margin-left: 50px;
+  align-items: center;
+  justify-content: center;
 }
 
 footer a:hover{
@@ -168,3 +172,61 @@ footer a:hover{
   text-shadow: 2px 2px 2px white; /* x, y, blur, color */
 
 }
+
+.bi-instagram{
+  position: relative;
+  top: -2.5px;
+}
+
+.bi-tiktok{
+  position: relative;
+  top: -2.5px;
+}
+
+
+
+#myCarousel, #secondCarousel {
+  margin-bottom: 24px;
+  border: 2px solid black;
+}
+
+#myCarousel .f-carousel__slide, #secondCarousel .f-carousel__slide {
+  text-align: center;
+  padding: 24px;
+  background: black;
+}
+
+.f-carousel {
+  grid-column: span 12;
+  
+  --f-arrow-pos: 110px;
+
+  --f-arrow-width: 38px;
+  --f-arrow-height: 38px;
+
+  --f-arrow-svg-width: 32px;
+  --f-arrow-svg-height: 32px;
+  --f-arrow-svg-stroke-width: 2.5;
+
+  --f-arrow-color: #e30e0e;
+  --f-arrow-shadow: 0 6px 12px -2px rgb(50 50 93 / 25%), 0 3px 7px -3px rgb(0 0
+          0 / 30%);
+
+  --f-arrow-border-radius: 50%;
+  --f-arrow-bg: black;
+  --f-arrow-hover-bg: black;
+  --f-arrow-active-bg: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+
+.f-carousel__slide img{
+  border: 3px solid red;
+  padding: 10px red ;
+}
+

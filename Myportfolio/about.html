@@ -8,6 +8,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 	<link rel="stylesheet" href="https://use.typekit.net/uvw8uxm.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css"/>
+	<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/carousel/carousel.arrows.css" />
+	<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0/dist/carousel/carousel.arrows.umd.js"></script> 
 	<link href="Blank1200px.css" rel="stylesheet" type="text/css">
 </head>
 <body>
@@ -22,9 +26,15 @@
 				<li><a class="home" href="about.html">About</a></li>
 			</ul>
 		</nav>
-		<img class="aboutimg" src="codyrhodes.jpeg" alt="Cody Rhodes">
-		<h3>About Me</h3>
-		<p class="metext"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut aliquam lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Sed euismod, nunc ut aliquam lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Sed euismod, nunc ut aliquam lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Sed euismod, nunc ut aliquam lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Sed euismod, nunc ut aliquam lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Sed euismod, nunc ut aliquam lacinia, nunc nisl aliquam nisl, eget aliquam nunc nisl eget nunc. Sed euismod, nunc ut aliquam lacinia, nunc.nisl aliquam.nisl, eget aliquam.nunc.nisl.eget.nunc. Sed.euismod,.nunc.ut.aliquam.lacinia,.nunc.nisl.aliquam.nisl,.eget.aliquam.n unc.n isl.eget.n unc. Sed.euismod,.n unc.ut.aliquam.lacinia,.n unc.n isl.aliquam.n isl,eget.aliquam.n unc.n isl.eget.n unc. Sed.euismod,.n unc.ut.aliquam.lacinia,.n unc.n isl.aliquam.n isl,eget.aliquam.n unc.n isl.eget.n unc. Sed.euismod,.n unc.ut.aliquam.lacinia,.n unc.n isl.aliquam.n isl,eget.aliquam.n unc.n isl.eget.n unc. Sed.euismod,.n unc.ut.aliquam.lacinia,.n unc.n isl.aliquam.n isl,eget.aliquam.n unc.n isl.eget.n unc. Sed.euismod,.n unc.ut.aliquam.lacinia,.n unc.n isl.aliquam.n isl,eget.aliquam.n unc.n isl.eget.n unc. Sed.euismod,	n_unc.ut	aliqu am.l acinia	,n_unc	n_isl	al iquam	n_isl	e get	al iquam	n_unc	n_isl	e get	n_unc	.S ed.eu ismod	,n_unc.ut	al iquam	l acinia	,n_unc	n_isl	al iquam	n_isl	e get	al iquam	n_unc	n_isl	e get	n_unc	.S ed.eu ismod	,n_unc.ut	al iquam	l acinia	,n_unc	n_isl	al iquam	n_isl	e get	al iquam	n_unc	n_isl	e get	n_unc	.S ed.eu ismod	,n_unc.ut	al iquam	l acinia	,n_unc	n_isl	al iquam	n_isl	e get	al iquam	n_unc	n_isl	e get	n_unc	.S ed.eu ismod	,n_unc.ut	al iquam	l acinia	,n_unc	n_isl	al iquam	n_isl	e get	al iquam	n_unc	n_isl	e get	n_unc	.S ed.eu ismod	,n_unc.ut	al iquam	l acinia	,n_unc	n_isl	al iquam	n_isl	e get	al iquam	n_unc	n_isl	e get	nUnc
+
+
+	<h3>About Me</h3>
+  <div class="f-carousel" id="myCarousel">
+  <div class="f-carousel__slide"><img src="368.jpg" alt="Cody Rhodes"></div>
+  <div class="f-carousel__slide"><img src="mom.jpg" alt="Mercy"></div>
+  <div class="f-carousel__slide"><img src="swoggle.jpg" alt="Another Image"></div>
+</div>
+	<p class="metext"> Hello, I am Quentin Duvall, a junior at Illinois State University studying audio and music production. On this site, you will find the beats I have made. I have maintained a gpa of 3.5 and am not sure what I plan on doing with my degree when I graduate. You are welcome to DM about my beats.  </p>
 
 		
 		<footer>
@@ -35,5 +45,10 @@
 	
 	</div>
 
+<script>
+    const container = document.getElementById("myCarousel");
+    const options = { infinite: false };
+    Carousel(container, options, { Arrows }).init();
+	</script>
 </body>
 </html>
